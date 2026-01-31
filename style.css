@@ -1,0 +1,177 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #080808;
+}
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px;
+  background-color: #1b1b1b;
+  height: 70px;
+  width: 1110px;
+  border-radius: 0 0 8px 8px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.left-section a {
+  text-decoration: none;
+  color: #9c9c9c;
+  font-family: "IBM Plex Mono";
+  font-size: 14px;
+  letter-spacing: 1%;
+  vertical-align: bottom;
+}
+
+.left-section li {
+  display: inline;
+}
+.left-section ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+  list-style: none;
+}
+
+.right-section {
+  display: flex;
+  width: 107.54px;
+  height: 17px;
+  align-items: center;
+  gap: 25px;
+  margin-left: 95px;
+}
+
+.right-section img {
+  display: block;
+}
+.icon-linkedin {
+  width: 18px;
+  height: 17px;
+  margin-bottom: 3px;
+}
+
+.icon-behance {
+  width: 21.6px;
+  height: 13.63px;
+}
+
+.icon-twitter {
+  width: 17.54;
+  height: 14.28;
+}
+
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center
+  flex-direction: column;
+  margin: 100px auto;
+}
+
+.name {
+    height: 247px;
+    width: 538px;
+    gap: 30px;
+    display: flex;
+    align-items: left;
+    flex-direction: column;
+ 
+}
+
+.name h1 {
+  font-family: "Raleway";
+  font-weight: 800;
+  font-size: 44px;
+  color: #ffffff;
+}
+
+.intro-text {
+  width: 492px;
+  height: 72px;
+  gap: 10px;
+}
+
+.intro-text p {
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 1%;
+  color: #9c9c9c;
+  line-height: 24px;
+}
+
+.btn {
+  width: 307.89px;
+  height: 63px;
+  border-radius: 4px;
+  border: 1px solid #62ba1b;
+  padding: 21px 64px;
+  background-color: #3f8e00;
+  color: white;
+  cursor: pointer;
+  font-family: "IBM Plex Mono";
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+
+}
+
+.profile_photo{
+    border-radius: 1000px;
+    width: 350px;
+    height: 350px;
+}
+
+footer {
+display: flex;
+  flex-direction: column;
+  align-items: center;
+                        
+}
+
+footer h6 {
+  margin: 0 0 16px 0;           
+  font-size: 14px;
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  color: #ffffff;
+  align-self: flex-start;
+  padding-left: 26%;
+ 
+
+    
+}
+
+.worked_with {
+  display: flex;
+  flex-wrap: wrap;              
+  gap: 32px;                    
+  align-items: center;
+  justify-content: center;     
+  width: 100%;                 
+  max-width: 1000px;          
+  
+}
+
+.worked_with img {
+  height: 32px;                 
+  display: block;
+  width: 160px;
+  height: 60px;
+ 
+}
+
